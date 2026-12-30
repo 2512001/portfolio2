@@ -96,11 +96,11 @@ export function ApiLabPanel() {
         status: 0,
         clientRttMs,
         explanation:
-          'Could not reach the local Express API server. Run `npm run dev` (or `npm run start`) to execute live requests. The rest of the portfolio stays fully usable offline.',
+          'The API Lab is temporarily unavailable. Please try again. You can still explore the rest of the portfolio.',
         body: {
           offline: true,
           message: err instanceof Error ? err.message : 'Network error',
-          hint: 'Expected Express backend at /api/demo/* (proxied to http://localhost:3001 in Vite dev mode).',
+          hint: 'Check your connection and retry this request.',
         },
         stages: [
           { name: 'Middleware', detail: 'Request did not reach Express server', status: 'error', durationMs: 0 },
